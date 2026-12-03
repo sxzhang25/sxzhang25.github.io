@@ -5,12 +5,12 @@
 # venue:   may contain inline HTML (e.g. <i>...</i>).
 # links:   label -> url, rendered in order as [label].
 
-- title: "Aggregating LLM-Based Weak Verifiers for Spatial Layout Generation"
-  authors: [Sharon Zhang, R. Kenny Jones, Jiajun Wu, Maneesh Agrawala]
-  venue: <i>In submission.</i>
-  links:
-    - arxiv: https://arxiv.org/abs/2606.05268
-    - project: /publications/layout-verifiers.html
+# - title: "Aggregating LLM-Based Weak Verifiers for Spatial Layout Generation"
+#   authors: [Sharon Zhang, R. Kenny Jones, Jiajun Wu, Maneesh Agrawala]
+#   venue: <i>In submission.</i>
+#   links:
+#     - arxiv: https://arxiv.org/abs/2606.05268
+#     - project: /publications/layout-verifiers.html
 
 - title: Providing Rapid Design Feedback for 3D Obstacle Course Games Using Constrained Solvability Queries
   authors: [Zander Majercik, Sharon Zhang, William Wang, Tejan Karmali, Fangjun Zhou, Yucheng Yuan, Jean-Peïc Chou, Maneesh Agrawala, Kayvon Fatahalian]
